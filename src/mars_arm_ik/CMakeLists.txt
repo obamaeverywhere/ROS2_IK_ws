@@ -10,7 +10,10 @@ find_package(rclcpp REQUIRED)
 find_package(geometry_msgs REQUIRED)
 find_package(sensor_msgs REQUIRED)
 
+
 add_executable(mars_arm_ik_node src/mars_arm_ik_node.cpp)
+ament_target_dependencies(mars_arm_ik_node rclcpp geometry_msgs sensor_msgs)
+
 ament_target_dependencies(mars_arm_ik_node rclcpp geometry_msgs sensor_msgs)
 
 install(TARGETS mars_arm_ik_node

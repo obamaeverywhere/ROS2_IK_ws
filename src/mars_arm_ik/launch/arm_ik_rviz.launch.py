@@ -9,8 +9,7 @@ def generate_launch_description():
     # CHANGE THIS filename to your actual URDF file name
     urdf_filename = "my_robot.urdf"
 
-    desc_share = get_package_share_directory("my_robot_description")
-    urdf_path = os.path.join(desc_share, "urdf", urdf_filename)
+    urdf_path = "/home/maheer/mongoltori/src/my_robot_description/urdf/my_robot.urdf"
 
     with open(urdf_path, "r") as f:
         robot_description = f.read()
